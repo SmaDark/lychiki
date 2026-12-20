@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Лучики — творческая студия в Хабаровске</title>
+<meta name="description" content="Изостудия, лепка, робототехника и подготовка к школе в Хабаровске.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d2b3f;--muted:#5a6b80;--orange:#2f6fb8;--gold:#2f6fb8;--cream:#f3f7fc;--pink:#e3edf8;--sage:#e6eff9;--line:#d8e2ee;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:#fff;font-family:Manrope,Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.container{width:min(1200px,calc(100% - 64px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:#f7fbffed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:28px}.brand{display:flex;align-items:center;gap:12px;min-width:220px}.sun{width:48px;height:48px;border-radius:50%;background:var(--gold);display:grid;place-items:center;font-size:28px;color:#fff}.brandname{font:30px Pacifico,cursive;color:var(--orange);line-height:1}.brand small{display:block;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+nav{display:flex;gap:22px;align-items:center;font-size:13px;font-weight:800}nav a:hover{color:var(--orange)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:99px;background:var(--gold);font-size:13px;font-weight:800;box-shadow:0 6px 16px #2f6fb830;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(.98)}.btn.secondary{background:#dcebfa}
+.hero{background:radial-gradient(ellipse at 12% 18%,#d9e9fb 0,transparent 35%),radial-gradient(ellipse at 90% 30%,#e3eefb 0,transparent 32%),var(--cream);padding:72px 0 64px}
+.hero-grid{display:grid;grid-template-columns:1fr .95fr;gap:70px;align-items:center}.kicker{font-size:12px;text-transform:uppercase;letter-spacing:.14em;font-weight:800;color:#2f6fb8}
+h1{font-size:clamp(44px,5vw,68px);line-height:1.08;letter-spacing:-.055em;margin:15px 0 22px;max-width:620px}h1 em{font-style:normal;color:var(--orange)}.hero-copy{font-size:18px;color:var(--muted);max-width:550px;margin:0 0 28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-frame{position:relative;padding:14px;background:white;border-radius:28px;box-shadow:0 22px 65px #2b4a701c;transform:rotate(1deg)}.hero-frame img{display:block;width:100%;height:430px;object-fit:contain;background:#eef3f9;border-radius:18px}.frame-caption{position:absolute;bottom:-17px;left:30px;background:#fff;border-radius:99px;padding:9px 18px;font-size:12px;font-weight:800;box-shadow:0 8px 20px #00000012}
+.stats{display:flex;gap:28px;margin-top:35px}.stat strong{display:block;font-size:26px;color:#2f5f9e;line-height:1.2}.stat span{font-size:11px;color:var(--muted);font-weight:700}
+section{padding:82px 0}.section-title{text-align:center;margin:0 auto 38px;max-width:680px}.section-title .kicker{margin-bottom:8px}.section-title h2{font-size:clamp(30px,3vw,42px);letter-spacing:-.04em;line-height:1.15;margin:0 0 12px}.section-title p{color:var(--muted);margin:0}
+.directions{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.dir-card{background:white;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 8px 30px #2a4a700a;transition:.2s}.dir-card:hover{transform:translateY(-4px);box-shadow:0 16px 35px #2a4a7018}.dir-photo{height:230px;background:#eef3f9;display:flex;align-items:center;justify-content:center;padding:10px}.dir-photo img{width:100%;height:100%;object-fit:contain;border-radius:12px}.dir-body{padding:20px 22px 23px}.dir-body h3{margin:0 0 7px;font-size:19px}.dir-body p{margin:0;color:var(--muted);font-size:14px}.age{display:inline-block;margin-top:14px;padding:5px 10px;background:var(--cream);border-radius:99px;font-size:11px;font-weight:800;color:#2f6db4}
+.about{background:var(--cream)}.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}.about-photo{padding:12px;background:white;border-radius:24px;box-shadow:0 16px 45px #3a5e8c16}.about-photo img{width:100%;height:440px;object-fit:contain;display:block;background:#eef3f9;border-radius:15px}.about-copy h2{font-size:42px;line-height:1.15;margin:10px 0 20px;letter-spacing:-.04em}.about-copy p{color:var(--muted);font-size:16px}.teacher-name{font-weight:800;color:#2f5f9e!important;margin-top:22px}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:stretch}.gallery-item{margin:0;background:#fff;border:1px solid var(--line);padding:9px;border-radius:17px;box-shadow:0 8px 25px #2a4a700b}.gallery-item img{width:100%;height:270px;object-fit:contain;display:block;background:#eef3f9;border-radius:10px}.gallery-item figcaption{font-size:12px;font-weight:800;padding:10px 4px 3px;color:var(--muted)}
+.banner-photo{width:100%;height:auto;max-height:300px;object-fit:contain;background:#eef3f9;border-radius:18px;margin-top:28px}
+.schedule{background:#edf4fb}.schedule-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.day{background:#fff;border:1px solid #d5e2f0;border-radius:17px;padding:20px 22px}.day h3{font-size:17px;color:#2f5f9e;margin:0 0 12px}.day p{font-size:13px;color:var(--muted);margin:7px 0;line-height:1.5}.day b{color:var(--ink)}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 24px #2a4a700a}table{width:100%;border-collapse:collapse;min-width:800px;background:#fff}th,td{text-align:left;padding:15px 17px;border-bottom:1px solid var(--line);font-size:13px}th{background:#dce9f7;color:#33567f;font-size:12px;text-transform:uppercase;letter-spacing:.04em}tr:last-child td{border-bottom:0}.fineprint{font-size:12px;color:var(--muted);margin-top:15px}
+.contact{background:var(--sage)}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.contact-card{background:white;border-radius:22px;padding:30px;border:1px solid #d8e2ee}.contact-card h3{font-size:22px;margin:0 0 12px}.contact-card p{color:var(--muted);margin:9px 0}.contact-card a.inline{font-weight:800;color:#2f6fb8}.contact-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.address-photo{width:100%;height:270px;object-fit:contain;background:#eef3f9;border-radius:14px;margin-top:10px}
+footer{background:#22395c;color:#e7f0fa;padding:26px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:1050px){.container{width:min(100% - 40px,900px)}nav{gap:13px;font-size:12px}.hero-grid{gap:35px}.hero-frame img{height:370px}.gallery-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){.container{width:calc(100% - 34px)}.nav{height:70px}.brand{min-width:0}.brandname{font-size:26px}nav{display:none}.nav>.btn{padding:10px 15px}.hero{padding:42px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:28px}.hero-grid{display:flex;flex-direction:column}.hero-copy{font-size:16px}.hero-frame{width:100%;transform:none}.hero-frame img{height:280px}.stats{gap:20px}.stat strong{font-size:22px}section{padding:55px 0}.directions{grid-template-columns:repeat(2,1fr);gap:13px}.dir-photo{height:170px}.dir-body{padding:15px}.dir-body h3{font-size:16px}.dir-body p{font-size:12px}.about-grid{gap:28px}.about-photo img{height:310px}.about-copy h2{font-size:34px}.gallery-grid{grid-template-columns:repeat(2,1fr);gap:12px}.gallery-item img{height:210px}.schedule-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.directions{grid-template-columns:1fr}.dir-photo{height:220px}.schedule-grid{grid-template-columns:1fr}.stats{justify-content:space-between;gap:8px}.stat span{font-size:10px}.gallery-grid{grid-template-columns:1fr 1fr}.gallery-item img{height:180px}.section-title{margin-bottom:27px}.section-title h2{font-size:30px}.hero-actions .btn{width:100%}.contact-card{padding:22px}}
+</style></head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="#top"><span class="sun">☀</span><span><span class="brandname">Лучики</span><small>творческая студия</small></span></a>
+<nav><a href="#about">О студии</a><a href="#directions">Направления</a><a href="#gallery">Работы</a><a href="#schedule">Расписание</a><a href="#prices">Цены</a><a href="#contacts">Контакты</a></nav>
+<a class="btn" href="tel:+79098060330">Позвонить</a></div></header>
+<main id="top">
+<section class="hero"><div class="container hero-grid"><div>
+<div class="kicker">Творческая студия · Хабаровск</div><h1>Творчество,<br>которое <em>зажигает</em></h1>
+<p class="hero-copy">Рисование, лепка, робототехника и подготовка к школе. Место, где дети пробуют новое, развивают воображение и с гордостью показывают свои работы.</p>
+<div class="hero-actions"><a class="btn" href="#contacts">Записаться на занятие</a><a class="btn secondary" href="#directions">Выбрать направление</a></div>
+<div class="stats"><div class="stat"><strong>30+</strong><span>лет педагогического опыта</span></div><div class="stat"><strong>3–15</strong><span>лет — возраст учеников</span></div><div class="stat"><strong>6</strong><span>направлений занятий</span></div></div>
+</div><div class="hero-frame"><img src="assets/clay-pink-botanical.jpg" alt="Ботаническая скульптура из полимерной глины"><div class="frame-caption">Идеи становятся творчеством</div></div></div></section>
+
+<section id="directions"><div class="container"><div class="section-title"><div class="kicker">Чем занимаемся</div><h2>Направления студии</h2><p>Подберём занятия по возрасту и интересам ребёнка.</p></div>
+<div class="directions">
+<article class="dir-card"><div class="dir-photo"><img src="assets/student-flower-painting.jpg" alt="Рисунок ученицы с цветочной композицией"></div><div class="dir-body"><h3>Изостудия</h3><p>Рисование, живопись, аппликация и знакомство с художественными техниками.</p><span class="age">3–14 лет</span></div></article>
+<article class="dir-card"><div class="dir-photo"><img src="assets/clay-pink-bouquet.jpg" alt="Композиция из полимерной глины"></div><div class="dir-body"><h3>Лепка и ботаническая скульптура</h3><p>Цветы, фигурки и декоративные композиции из полимерной глины.</p><span class="age">5–14 лет</span></div></article>
+<article class="dir-card"><div class="dir-photo"><img src="assets/robotics-project.jpg" alt="Детский конструкторский проект на занятии"></div><div class="dir-body"><h3>Робототехника</h3><p>Конструирование, инженерные задачи и знакомство с технологиями.</p><span class="age">Группы по пятницам и субботам</span></div></article>
+<article class="dir-card"><div class="dir-photo"><img src="assets/student-green-art.jpg" alt="Ученица с собственной творческой работой"></div><div class="dir-body"><h3>Подготовка к школе</h3><p>Занятия для будущих первоклассников в группах и индивидуально.</p><span class="age">4–7 лет</span></div></article>
+<article class="dir-card"><div class="dir-photo"><img src="assets/three-students-art.jpg" alt="Дети с работами из студии"></div><div class="dir-body"><h3>Развивающие занятия</h3><p>Игровые и творческие задания для дошкольников.</p><span class="age">Дошкольники</span></div></article>
+<article class="dir-card"><div class="dir-photo"><img src="assets/clay-white-bouquet.jpg" alt="Авторская цветочная композиция"></div><div class="dir-body"><h3>Мастер-классы</h3><p>Творческие встречи для детей и взрослых по предварительной записи.</p><span class="age">Дети и взрослые</span></div></article>
+</div></div></section>
+
+<section id="about" class="about"><div class="container about-grid"><div class="about-photo"><img src="assets/teacher-at-fountain.jpg" alt="Татьяна Валерьевна, преподаватель студии Лучики"></div><div class="about-copy"><div class="kicker">Немного о нас</div><h2>Творческая атмосфера и внимание к каждому</h2><p>«Лучики» — пространство для творчества, развития и вдохновения. Более 30 лет педагогического опыта помогают создавать занятия, на которых дети учатся новому и раскрывают свои способности.</p><p>Занятия ведёт Казьмина Татьяна Валерьевна — педагог с художественным и дошкольным образованием, опытом преподавания и дополнительной профессиональной подготовкой.</p><p class="teacher-name">Казьмина Татьяна Валерьевна · преподаватель студии</p></div></div></section>
+
+<section id="gallery"><div class="container"><div class="section-title"><div class="kicker">Из мастерской</div><h2>Работы и моменты студии</h2><p>Настоящие фотографии, без искусственно сгенерированных лиц и подмены работ.</p></div>
+<div class="gallery-grid">
+<figure class="gallery-item"><img src="assets/clay-red-flowers.jpg" alt="Красные цветы из полимерной глины"><figcaption>Цветочная композиция</figcaption></figure>
+<figure class="gallery-item"><img src="assets/clay-pink-bouquet.jpg" alt="Розовые цветы из полимерной глины"><figcaption>Работа из полимерной глины</figcaption></figure>
+<figure class="gallery-item"><img src="assets/clay-white-bouquet.jpg" alt="Белый букет ручной работы"><figcaption>Ботаническая скульптура</figcaption></figure>
+<figure class="gallery-item"><img src="assets/clay-pink-botanical.jpg" alt="Розовая цветочная композиция ручной работы"><figcaption>Цветы ручной работы</figcaption></figure>
+<figure class="gallery-item"><img src="assets/students-with-awards.jpg" alt="Две ученицы с дипломами и работами"><figcaption>Успехи учеников</figcaption></figure>
+<figure class="gallery-item"><img src="assets/two-students-drawings.jpg" alt="Две ученицы показывают рисунки"><figcaption>Творческие занятия</figcaption></figure>
+<figure class="gallery-item"><img src="assets/student-seaside-painting.jpg" alt="Ученица с рисунком морского пейзажа"><figcaption>Рисунок ученицы</figcaption></figure>
+<figure class="gallery-item"><img src="assets/student-with-paper-flowers.jpg" alt="Ученица с цветочной поделкой"><figcaption>Работа ученицы</figcaption></figure>
+</div><p class="fineprint">Фотографии детей можно публиковать на открытом сайте только при наличии согласия их родителей или законных представителей.</p>
+<img class="banner-photo" src="assets/studio-banner.jpg" alt="Баннер творческой студии Лучики"></div></section>
+
+<section id="schedule" class="schedule"><div class="container"><div class="section-title"><div class="kicker">Планируйте заранее</div><h2>Расписание</h2><p>Расписание по предоставленным данным. Перед запуском сайта нужно подтвердить его актуальность.</p></div><div class="schedule-grid">
+<div class="day"><h3>Понедельник</h3><p><b>16:50–17:30</b> — ИЗО, 4–5 лет</p><p><b>17:45–18:45</b> — «Живая сказка», 5–7 лет</p><p><b>19:00–20:00</b> — ИЗО, 6–7 лет</p></div>
+<div class="day"><h3>Вторник</h3><p><b>10:00–11:30</b> — ИЗО, 8–14 лет</p><p><b>15:00–16:30</b> — ИЗО, 7–14 лет</p><p><b>17:15–18:30</b> — Подготовка к школе, 5–6 лет</p><p><b>18:45–20:30</b> — Подготовка к школе, 6–7 лет</p></div>
+<div class="day"><h3>Среда</h3><p><b>09:30–11:30</b> — «Чудеса из глины», 8–14 лет</p><p><b>15:00–17:00</b> — «Чудеса из глины», 7–14 лет</p><p><b>17:30–18:30</b> — ИЗО, 5–6 лет</p><p><b>18:45–20:30</b> — Подготовка к школе, 6–7 лет</p></div>
+<div class="day"><h3>Четверг</h3><p><b>10:00–11:30</b> — ИЗО, 8–13 лет</p><p><b>13:00–15:00</b> — ИЗО «Первоклашки», 7–8 лет</p><p><b>15:30–17:00</b> — ИЗО, 7–14 лет</p><p><b>17:40–18:20</b> — ИЗО, 4–5 лет</p><p><b>18:45–20:30</b> — Подготовка к школе, 6–7 лет</p></div>
+<div class="day"><h3>Пятница</h3><p><b>16:15–17:30</b> — Робототехника, дошкольники</p><p><b>17:45–18:45</b> — ИЗО, 6–7 лет</p><p><b>19:00–20:00</b> — «Живая сказка», 5–7 лет</p></div>
+<div class="day"><h3>Суббота</h3><p><b>10:00–11:45</b> — Подготовка к школе, 6–7 лет</p><p><b>12:00–13:30</b> — Подготовка к школе, 5–6 лет</p><p><b>14:15–16:15</b> — «Чудеса из глины», 7–14 лет</p><p><b>16:30–17:30</b> — ИЗО, 5–6 лет</p><p><b>17:45–19:00</b> — Робототехника</p></div>
+</div></div></section>
+
+<section id="prices"><div class="container"><div class="section-title"><div class="kicker">Прозрачно и понятно</div><h2>Стоимость занятий</h2><p>Цены по предоставленному прайсу. Абонемент зависит от количества занятий в месяце.</p></div>
+<div class="table-wrap"><table><thead><tr><th>Направление</th><th>Возраст</th><th>Длительность</th><th>Занятие</th><th>Абонемент</th><th>Разовое</th></tr></thead><tbody>
+<tr><td>ИЗО</td><td>3–4 года</td><td>30 мин</td><td>350 ₽</td><td>2 800–3 150 ₽</td><td>400 ₽</td></tr>
+<tr><td>ИЗО</td><td>4–5 лет</td><td>40 мин</td><td>400 ₽</td><td>3 200–3 600 ₽</td><td>500 ₽</td></tr>
+<tr><td>ИЗО</td><td>5–7 лет</td><td>1 ч</td><td>500 ₽</td><td>4 000–4 500 ₽</td><td>550 ₽</td></tr>
+<tr><td>ИЗО</td><td>7–14 лет</td><td>1,5 ч</td><td>600 ₽</td><td>4 800–5 400 ₽</td><td>650 ₽</td></tr>
+<tr><td>ИЗО «Первоклашки»</td><td>7–8 лет</td><td>2 ч</td><td>1 000 ₽</td><td>4 000–5 000 ₽</td><td>1 100 ₽</td></tr>
+<tr><td>«Живая сказка»</td><td>5–7 лет</td><td>1 ч</td><td>550 ₽</td><td>2 200–2 750 ₽</td><td>600 ₽</td></tr>
+<tr><td>«Чудеса из глины»</td><td>7–14 лет</td><td>2 ч</td><td>800 ₽</td><td>3 200–5 000 ₽</td><td>1 000 ₽</td></tr>
+<tr><td>Робототехника</td><td>5–12 лет</td><td>1 ч 15 мин</td><td>600 ₽</td><td>2 400–3 000 ₽</td><td>700 ₽</td></tr>
+<tr><td>Подготовка к школе</td><td>5–6 лет</td><td>1 ч 20 мин</td><td>550 ₽</td><td>4 400–4 950 ₽</td><td>Уточняйте</td></tr>
+<tr><td>Подготовка к школе</td><td>6–7 лет</td><td>1 ч 45 мин</td><td>600 ₽</td><td>4 800–5 400 ₽</td><td>Уточняйте</td></tr>
+<tr><td>Развивающие занятия</td><td>4–5 лет</td><td>1 ч</td><td>500 ₽</td><td>4 000–4 500 ₽</td><td>Уточняйте</td></tr>
+</tbody></table></div><p class="fineprint">Художественные материалы включены в стоимость. Для «Чудес из глины» отдельно указан взнос 3 500 ₽ на покупку глины. Индивидуальная подготовка к школе и мастер-классы — по договорённости.</p></div></section>
+
+<section id="contacts" class="contact"><div class="container"><div class="section-title"><div class="kicker">Ждём вас</div><h2>Контакты и запись</h2><p>Свяжитесь с преподавателем, чтобы уточнить свободные места и записаться.</p></div><div class="contact-grid">
+<div class="contact-card"><h3>Студия «Лучики»</h3><p>г. Хабаровск, ул. Флегонтова, 4</p><p>Телефон: <a class="inline" href="tel:+79098060330">+7 (909) 806-03-30</a></p><p>ВКонтакте: <a class="inline" href="https://m.vk.ru/club211374502" target="_blank" rel="noopener">сообщество «Лучики»</a></p><div class="contact-actions"><a class="btn" href="tel:+79098060330">Позвонить</a><a class="btn secondary" href="https://api.whatsapp.com/send?phone=79098060330&amp;text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BE%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D1%8F%D1%85%20%D0%B2%20%D1%81%D1%82%D1%83%D0%B4%D0%B8%D0%B8%20%C2%AB%D0%9B%D1%83%D1%87%D0%B8%D0%BA%D0%B8%C2%BB." target="_blank" rel="noopener">Написать в WhatsApp</a></div></div>
+<div class="contact-card"><h3>Перед первым посещением</h3><p>Пробное занятие платное. Уточните у преподавателя актуальное расписание, наличие мест и подходящую возрастную группу.</p><img class="address-photo" src="assets/studio-entrance-full.jpg" alt="Вход в творческую студию Лучики"></div>
+</div></div></section>
+</main><footer><div class="container foot"><span>© «Лучики» · центр детского творчества</span><span>Хабаровск, ул. Флегонтова, 4</span></div></footer>
+</body></html>
