@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://smadark.github.io/lychiki/sitemap.xml
